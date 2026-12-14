@@ -68,6 +68,8 @@ swift rlhf \
   --seed 42
 ```
 
+Notebook 使用方式见 grpo_demo.ipynb。
+
 ## 输出
 
 | 指标 | 值 |
@@ -90,3 +92,4 @@ swift rlhf \
 
 - `reward_curve.png`：reward / loss 训练曲线（1520×1200）
 - `logging.jsonl`：逐 step 指标（50 个 train step + eval + train_runtime，共 53 行）
+- `grpo_demo.ipynb`：完整 Notebook 流程（环境检查、依赖安装、smoke、后台训练、日志与曲线）
